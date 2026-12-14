@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dcu3fsx6d361f"
+path="res://.godot/imported/shuffling cards sfx.mp3-dc7e4487063d2959c0eeca114165186b.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds effects/shuffling cards sfx.mp3"
+dest_files=["res://.godot/imported/shuffling cards sfx.mp3-dc7e4487063d2959c0eeca114165186b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
