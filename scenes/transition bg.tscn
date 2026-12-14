@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dgekaepte4wa"]
+
+[ext_resource type="Texture2D" uid="uid://ctb3u2juf0c6b" path="res://assets/bg.png" id="1_0w2kh"]
+[ext_resource type="AudioStream" uid="uid://dj6w7v20tlww1" path="res://assets/sounds effects/jazz music.mp3" id="2_8aoft"]
+
+[node name="TransitionBg" type="TextureRect" unique_id=663394883]
+z_index = -50
+texture_filter = 1
+scale = Vector2(6, 6)
+texture = ExtResource("1_0w2kh")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=848152224]
+stream = ExtResource("2_8aoft")
+autoplay = true

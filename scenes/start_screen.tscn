@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bdjfwkdguwnik"]
+
+[ext_resource type="Script" uid="uid://cywm5y8n6bxct" path="res://scripts/start_screen.gd" id="1_tx5wa"]
+[ext_resource type="Texture2D" uid="uid://ctb3u2juf0c6b" path="res://assets/bg.png" id="2_o7i0r"]
+[ext_resource type="AudioStream" uid="uid://dcu3fsx6d361f" path="res://assets/sounds effects/shuffling cards sfx.mp3" id="3_he1sj"]
+[ext_resource type="StyleBox" uid="uid://4d736q35g80h" path="res://scenes/main buttons.tres" id="3_hm208"]
+[ext_resource type="StyleBox" uid="uid://ctq5ye5o7vid8" path="res://scenes/main button hover.tres" id="4_5pab1"]
+
+[node name="start screen" type="Node2D" unique_id=1525470230]
+script = ExtResource("1_tx5wa")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1750512772]
+texture_filter = 1
+offset_right = 192.0
+offset_bottom = 108.0
+scale = Vector2(6, 6)
+texture = ExtResource("2_o7i0r")
+
+[node name="start" type="Button" parent="." unique_id=1530151597]
+unique_name_in_owner = true
+offset_left = 371.0
+offset_top = -150.0
+offset_right = 739.0
+offset_bottom = -14.0
+theme_override_font_sizes/font_size = 128
+theme_override_styles/normal = ExtResource("3_hm208")
+theme_override_styles/pressed = ExtResource("3_hm208")
+theme_override_styles/hover = ExtResource("4_5pab1")
+text = "START!"
+
+[node name="Timer" type="Timer" parent="." unique_id=349628807]
+
+[node name="shuffle" type="AudioStreamPlayer" parent="." unique_id=83855425]
+unique_name_in_owner = true
+stream = ExtResource("3_he1sj")
+volume_db = 5.474
+
+[connection signal="pressed" from="start" to="." method="_on_start_pressed"]

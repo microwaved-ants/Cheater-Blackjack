@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://da45m8hbifnyi"]
+
+[ext_resource type="Script" uid="uid://bn26s01fbfy5b" path="res://scenes/tutorial.gd" id="1_g2equ"]
+[ext_resource type="Texture2D" uid="uid://ctu2s2jno8q7x" path="res://assets/cutscenes/1.png" id="2_tbcdj"]
+[ext_resource type="Texture2D" uid="uid://d3o6o720kk3en" path="res://assets/cutscenes/10.png" id="3_ej4tf"]
+[ext_resource type="Texture2D" uid="uid://dnyr8isacmfcy" path="res://assets/cutscenes/2.png" id="4_0hilk"]
+[ext_resource type="Texture2D" uid="uid://p5msv35cf23v" path="res://assets/cutscenes/3.png" id="5_wr8iv"]
+[ext_resource type="Texture2D" uid="uid://bha1i2rei2lqw" path="res://assets/cutscenes/4.png" id="6_e13mp"]
+[ext_resource type="Texture2D" uid="uid://dubxnllmgnyr8" path="res://assets/cutscenes/5.png" id="7_vrdqu"]
+[ext_resource type="Texture2D" uid="uid://dpan2qil7medk" path="res://assets/cutscenes/6.png" id="8_cmspm"]
+[ext_resource type="Texture2D" uid="uid://2lptwkaiq1ys" path="res://assets/cutscenes/7.png" id="9_ikfo1"]
+[ext_resource type="Texture2D" uid="uid://bvea6hkkcp6sd" path="res://assets/cutscenes/8.png" id="10_dwom6"]
+[ext_resource type="Texture2D" uid="uid://3n5bcl8n2anv" path="res://assets/cutscenes/9.png" id="11_bl2xa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15kfc"]
+atlas = ExtResource("2_tbcdj")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7a100"]
+atlas = ExtResource("3_ej4tf")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_feaue"]
+atlas = ExtResource("4_0hilk")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_210s6"]
+atlas = ExtResource("5_wr8iv")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qvs7"]
+atlas = ExtResource("6_e13mp")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qbchm"]
+atlas = ExtResource("7_vrdqu")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gxgfo"]
+atlas = ExtResource("8_cmspm")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sbw1o"]
+atlas = ExtResource("9_ikfo1")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_06rsu"]
+atlas = ExtResource("10_dwom6")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4gq6d"]
+atlas = ExtResource("11_bl2xa")
+region = Rect2(0, 0, 1152, 648)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u4yap"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15kfc")
+}],
+"loop": 1,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7a100")
+}],
+"loop": 1,
+"name": &"10",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_feaue")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_210s6")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qvs7")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qbchm")
+}],
+"loop": 1,
+"name": &"5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gxgfo")
+}],
+"loop": 1,
+"name": &"6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sbw1o")
+}],
+"loop": 1,
+"name": &"7",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_06rsu")
+}],
+"loop": 1,
+"name": &"8",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4gq6d")
+}],
+"loop": 1,
+"name": &"9",
+"speed": 5.0
+}]
+
+[node name="tutorial" type="Node2D" unique_id=1058222309]
+script = ExtResource("1_g2equ")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1157422786]
+unique_name_in_owner = true
+position = Vector2(575, 325)
+sprite_frames = SubResource("SpriteFrames_u4yap")
+animation = &"1"
+
+[node name="Button" type="Button" parent="." unique_id=1686042635]
+offset_left = 1057.0
+offset_top = 548.0
+offset_right = 1132.0
+offset_bottom = 620.0
+text = ">"
+
+[node name="Timer" type="Timer" parent="." unique_id=712097594]
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

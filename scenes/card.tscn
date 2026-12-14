@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://biggnkxoy6csh"]
+
+[ext_resource type="Script" uid="uid://dwkbjfj8v2s4w" path="res://scripts/card.gd" id="1_d81rb"]
+[ext_resource type="Texture2D" uid="uid://ct2caxbih27j5" path="res://assets/card.png" id="2_6u4wf"]
+[ext_resource type="Texture2D" uid="uid://db7xg52ysq6lb" path="res://assets/clubs.png" id="3_6ligt"]
+[ext_resource type="FontFile" uid="uid://d08mdy87trnlb" path="res://assets/fonts/GrapeSoda.ttf" id="3_8w5pg"]
+[ext_resource type="Texture2D" uid="uid://bdu6mywolxhyu" path="res://assets/diamonds.png" id="4_8w5pg"]
+[ext_resource type="Texture2D" uid="uid://bfs2ykskiojy0" path="res://assets/hearts.png" id="5_nvopj"]
+[ext_resource type="Texture2D" uid="uid://ctjjhsrdfgxgg" path="res://assets/spades.png" id="6_1yd6c"]
+[ext_resource type="AudioStream" uid="uid://coyc7wpy6uikt" path="res://assets/sounds effects/card sfx.wav" id="8_nvopj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u4yap"]
+size = Vector2(190, 262)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_we8pq"]
+atlas = ExtResource("3_6ligt")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wvaf"]
+atlas = ExtResource("4_8w5pg")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8dfr"]
+atlas = ExtResource("5_nvopj")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hpf3o"]
+atlas = ExtResource("6_1yd6c")
+region = Rect2(0, 0, 50, 50)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u4yap"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_we8pq")
+}],
+"loop": 1,
+"name": &"clubs",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wvaf")
+}],
+"loop": 1,
+"name": &"diamonds",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8dfr")
+}],
+"loop": 1,
+"name": &"hearts",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hpf3o")
+}],
+"loop": 1,
+"name": &"spades",
+"speed": 5.0
+}]
+
+[node name="card" type="Node2D" unique_id=340522129]
+script = ExtResource("1_d81rb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1266235426]
+texture_filter = 1
+scale = Vector2(6, 6)
+texture = ExtResource("2_6u4wf")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1030099429]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1901589166]
+shape = SubResource("RectangleShape2D_u4yap")
+
+[node name="number" type="Label" parent="." unique_id=1135063503]
+unique_name_in_owner = true
+offset_left = -71.63
+offset_top = -106.19
+offset_right = -31.629997
+offset_bottom = -73.19
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_8w5pg")
+theme_override_font_sizes/font_size = 32
+text = "12"
+
+[node name="suit" type="AnimatedSprite2D" parent="." unique_id=1416288923]
+unique_name_in_owner = true
+texture_filter = 1
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_u4yap")
+animation = &"spades"
+
+[node name="card sfx" type="AudioStreamPlayer" parent="." unique_id=1887011544]
+unique_name_in_owner = true
+stream = ExtResource("8_nvopj")
+
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

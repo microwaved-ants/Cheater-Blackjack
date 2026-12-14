@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://dffkbbvad3a7f"]
+
+[ext_resource type="Script" uid="uid://o2tp1trkqkmf" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://d4kohssmsr0tn" path="res://scenes/do_hickey_cheater_device.tscn" id="2_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://ctb3u2juf0c6b" path="res://assets/bg.png" id="2_sugp2"]
+[ext_resource type="StyleBox" uid="uid://4d736q35g80h" path="res://scenes/main buttons.tres" id="3_tbgi4"]
+[ext_resource type="StyleBox" uid="uid://2i1ai042ydba" path="res://scenes/do-hickey button.tres" id="4_tefeu"]
+[ext_resource type="StyleBox" uid="uid://ctq5ye5o7vid8" path="res://scenes/main button hover.tres" id="5_tefeu"]
+
+[node name="main" type="Node2D" unique_id=261369926]
+script = ExtResource("1_o5qli")
+
+[node name="bg" type="TextureRect" parent="." unique_id=6859715]
+texture_filter = 1
+offset_right = 192.0
+offset_bottom = 108.0
+scale = Vector2(6, 6)
+texture = ExtResource("2_sugp2")
+
+[node name="HIT" type="Button" parent="." unique_id=1973422565]
+unique_name_in_owner = true
+offset_left = 992.0
+offset_top = 21.0
+offset_right = 1134.0
+offset_bottom = 104.0
+theme_override_styles/normal = ExtResource("3_tbgi4")
+theme_override_styles/normal_mirrored = ExtResource("4_tefeu")
+theme_override_styles/hover = ExtResource("5_tefeu")
+text = "HIT!"
+
+[node name="hand total" type="Label" parent="." unique_id=239745237]
+unique_name_in_owner = true
+offset_left = 1050.0
+offset_top = 118.0
+offset_right = 1117.0
+offset_bottom = 163.0
+theme_override_font_sizes/font_size = 32
+text = "0/21"
+
+[node name="do-hickey cheater device" parent="." unique_id=706943376 instance=ExtResource("2_0wfyh")]
+unique_name_in_owner = true
+position = Vector2(500, 850)
+
+[node name="grab do hickey" type="Button" parent="." unique_id=1995752986]
+unique_name_in_owner = true
+z_index = 1
+offset_left = 868.0
+offset_top = 528.0
+offset_right = 1139.0002
+offset_bottom = 633.0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = ExtResource("3_tbgi4")
+theme_override_styles/pressed = ExtResource("3_tbgi4")
+theme_override_styles/hover = ExtResource("5_tefeu")
+text = "GRAB DO HICKEY"
+
+[node name="Timer" type="Timer" parent="." unique_id=1601033564]
+
+[node name="stand" type="Button" parent="." unique_id=160132911]
+unique_name_in_owner = true
+offset_left = 996.0
+offset_top = 177.0
+offset_right = 1137.0
+offset_bottom = 279.0
+theme_override_styles/normal = ExtResource("3_tbgi4")
+theme_override_styles/pressed = ExtResource("3_tbgi4")
+theme_override_styles/hover = ExtResource("5_tefeu")
+text = "STAND
+"
+
+[node name="YOU win or lose" type="Label" parent="." unique_id=63388148]
+unique_name_in_owner = true
+visible = false
+offset_left = 67.0
+offset_top = 75.0
+offset_right = 1048.0
+offset_bottom = 250.0
+theme_override_font_sizes/font_size = 128
+text = "PLACERHOLDER"
+
+[node name="reason for lose_win" type="Label" parent="." unique_id=582289582]
+unique_name_in_owner = true
+visible = false
+offset_left = 78.0
+offset_top = 183.0
+offset_right = 434.0
+offset_bottom = 247.0
+theme_override_font_sizes/font_size = 64
+text = "PLACEHOLDER"
+
+[node name="enemy move" type="Label" parent="." unique_id=519145986]
+unique_name_in_owner = true
+offset_left = 345.0
+offset_top = 244.0
+offset_right = 733.0
+offset_bottom = 308.0
+theme_override_font_sizes/font_size = 64
+text = "PLACERHOLDER"
+
+[node name="enemy\'s score" type="Label" parent="." unique_id=687546570]
+unique_name_in_owner = true
+offset_left = 8.0
+offset_top = 3.0
+offset_right = 161.0
+offset_bottom = 93.0
+theme_override_font_sizes/font_size = 32
+text = "Place"
+
+[connection signal="pressed" from="HIT" to="." method="_on_hit_pressed"]
+[connection signal="script_changed" from="HIT" to="." method="_on_hit_script_changed"]
+[connection signal="pressed" from="grab do hickey" to="." method="_on_grab_do_hickey_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="stand" to="." method="_on_stand_pressed"]

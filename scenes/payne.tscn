@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dsv50fd7p2pwd"]
+
+[ext_resource type="Texture2D" uid="uid://du2ww66nbdq5o" path="res://assets/Payne2.png" id="1_dmtya"]
+
+[node name="payne" type="Node2D" unique_id=511414809]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1510807846]
+texture_filter = 1
+scale = Vector2(3, 3)
+texture = ExtResource("1_dmtya")
